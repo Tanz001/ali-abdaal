@@ -1,0 +1,6 @@
+{
+  "name": "Ali Abdaal — Unofficial Concept Homepage",
+  "description": "An unofficial editorial concept homepage for Ali Abdaal featuring an interactive goal router, warm beige design system, and scroll-driven storytelling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
